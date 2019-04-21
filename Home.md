@@ -1,0 +1,2 @@
+I'd like the code to be in Python ideally.
+The 1st step would be to recognize a monophonic song that plays a simple sine wave sound. This timbre has no partials, only the fundamental frequency of the note (for example only 440Hz for middle A). But the algorithm should detect the timing, duration, pitch and amplitude of each note.
